@@ -7,13 +7,18 @@
 ## <img src="https://c.tenor.com/NCRHhqkXrJYAAAAi/programmers-go-internet.gif" width="25">  <b>About Me</b>
 I'm a fullstack engineer based in _Phnom Penh_, **Cambodia.**
 
+
+#### Quotes
+
+> "Design is about the cost of the next change."
+
 <br>
 
 <p>
 
--  🔭 explore
+-  🔭 Explore
 
-- ⚡️ re-charge
+- ⚡️ Re-charge
 
 - 🌱 and groooow...
 
